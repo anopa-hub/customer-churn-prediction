@@ -213,6 +213,12 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
+# Ignore local dataset files
+*.csv
+*.xlsx
+
+# Ignore environment files
+.env
 
 # Marimo
 marimo/_static/
