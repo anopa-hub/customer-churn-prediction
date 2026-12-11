@@ -77,7 +77,7 @@ The project follows these main steps:
 10. **Model Evaluation** – Compare model performance using classification metrics and cross-validation.
 
 ## Exploratory Data Analysis (EDA)
-
+![EDA Overview](images/eda_overview.png)
 Exploratory Data Analysis was performed to understand customer characteristics and identify patterns associated with churn.
 
 The following visualizations were created:
