@@ -1,7 +1,11 @@
 # Dataset
 
-This folder is intended for the Telco Customer Churn dataset used in this project.
+This project uses the Telco Customer Churn dataset for customer churn prediction.
 
-The dataset is not included in this repository.
+The original dataset contains 7,043 customer records and 21 columns.
 
-Please obtain the dataset from its original source before running the notebook.
+The dataset is not included in this repository. Please obtain the dataset separately and place it in this folder before running the notebook.
+
+**Target Variable:** `Churn`
+
+**Problem Type:** Binary Classification
